@@ -19,6 +19,7 @@ print("countries - ", countries)
 #2. Using extend() - Add lists together
 murangaSubCounties = ["Kiharu", "kangema"]
 kiambuSubCounties = ["gatundu", "thika"]
+kirinyagaSubCounties = ["kerugoya", "mwea"]
 murangaSubCounties.extend(kiambuSubCounties)
 print("Muranga Sub-Counties ->", murangaSubCounties)
 
@@ -52,7 +53,7 @@ print("Variable type for greetins2 - ",type(greetins2))
 
 chan2024 = ("kenya", 1, "uganga", 22, "Tanzania", 345)
 print("chan2024 - ",chan2024)
-#chan2024[0] = "nigeria" - TypeError: 'tuple' object does not support item assignment
+#chan2024[0] = "nigeria" - Immutable(cannot be changed after they are created)!!!
 print("Fist element in the tuple: ",chan2024[0])
 
 #Python Tuple Methods
